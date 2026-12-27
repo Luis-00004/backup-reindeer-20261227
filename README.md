@@ -19,6 +19,11 @@ is a pull-start generator — Santa yanks the cord and Gus coughs to
 life only when Rudolph's nose blacks out, so the backup plan is
 literally a backup generator for the light that guides the sleigh.
 Name, job and trigger land in one breath, with no wasted words.
+The pull-start detail does the extra work: like a real recoil-start
+generator, Gus does not glow on demand — he sputters, catches, and
+needs a moment to warm up, which is exactly why he is the backup and
+not the lead. Rudolph is instant light; Gus is emergency power you
+only crank when the main light fails, noise and all.
 
 Run it with:
 
