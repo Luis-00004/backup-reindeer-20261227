@@ -4,7 +4,10 @@
 Generator Gus is not a spare with a similar glow. He is a pull-start
 generator: Santa yanks the cord and Gus coughs to life only when
 Rudolph's nose blacks out, so the backup plan is literally a backup
-generator for the light that guides the sleigh.
+generator for the light that guides the sleigh. The recoil-start
+mechanism is the joke and the logic at once: Gus sputters and needs
+warming up, so he only makes sense as emergency power cranked in a
+blackout, never as the everyday lead.
 """
 
 import os
